@@ -1,6 +1,10 @@
 {
   "name": "@tensflare/llamaindex",
   "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tensflare/truss-llamaindex.git"
+  },
   "publishConfig": { "access": "public" },
   "description": "LlamaIndex middleware that injects Truss recording into query and retrieve operations",
   "type": "module",
